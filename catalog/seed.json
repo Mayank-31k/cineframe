@@ -1,0 +1,3812 @@
+[
+  {
+    "id": "tt1877830",
+    "name": "The Batman",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-03-04T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery"
+    ],
+    "description": "When a sadistic serial killer begins murdering key political figures in Gotham, the Batman is forced to investigate the city's hidden corruption and question his family's involvement.",
+    "director": "Matt Reeves",
+    "cast": [
+      "Robert Pattinson",
+      "Zoë Kravitz",
+      "Jeffrey Wright"
+    ],
+    "runtime": 177,
+    "rating": 7.8,
+    "trailer": "vc7_mH2PWHs"
+  },
+  {
+    "id": "tt11280740",
+    "name": "Severance",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-02-18T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+    "director": "",
+    "cast": [
+      "Adam Scott",
+      "Britt Lower",
+      "Zach Cherry"
+    ],
+    "runtime": 49,
+    "rating": 8.6,
+    "trailer": "xEQP4VVuyrY"
+  },
+  {
+    "id": "tt12042730",
+    "name": "Project Hail Mary",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-03-20T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "description": "A science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a mysterious substance killing Earth's sun, and realizes that an unexpected friendship may be the key.",
+    "director": "Phil Lord, Christopher Miller",
+    "cast": [
+      "Ryan Gosling",
+      "Sandra Hüller",
+      "James Ortiz"
+    ],
+    "runtime": 157,
+    "rating": 8.2,
+    "trailer": "Q2UjkMU_ZWQ"
+  },
+  {
+    "id": "tt31193180",
+    "name": "Sinners",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-04-18T00:00:00.000Z",
+    "genres": [
+      "Horror"
+    ],
+    "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+    "director": "Ryan Coogler",
+    "cast": [
+      "Michael B. Jordan",
+      "Jack O&apos;Connell",
+      "Hailee Steinfeld"
+    ],
+    "runtime": 138,
+    "rating": 7.5,
+    "trailer": "l2h2lC0vlX4"
+  },
+  {
+    "id": "tt3581920",
+    "name": "The Last of Us",
+    "type": "series",
+    "year": 2023,
+    "released": "2023-01-15T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope.",
+    "director": "",
+    "cast": [
+      "Bella Ramsey",
+      "Pedro Pascal",
+      "Gabriel Luna"
+    ],
+    "runtime": 56,
+    "rating": 8.4
+  },
+  {
+    "id": "tt16311594",
+    "name": "F1: The Movie",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-06-27T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Sport"
+    ],
+    "description": "A Formula One driver comes out of retirement to mentor and team up with a younger driver.",
+    "director": "Joseph Kosinski",
+    "cast": [
+      "Brad Pitt",
+      "Damson Idris",
+      "Javier Bardem"
+    ],
+    "runtime": 156,
+    "rating": 7.6,
+    "trailer": "ge_ABjtYx88"
+  },
+  {
+    "id": "tt9362722",
+    "name": "Spider-Man: Across the Spider-Verse",
+    "type": "movie",
+    "year": 2023,
+    "released": "2023-06-02T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
+    "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+    "cast": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Brian Tyree Henry"
+    ],
+    "runtime": 140,
+    "rating": 8.5,
+    "trailer": "yFrxzaBLDQM"
+  },
+  {
+    "id": "tt12637874",
+    "name": "Fallout",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-04-10T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "In a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits.",
+    "director": "",
+    "cast": [
+      "Ella Purnell",
+      "Aaron Moten",
+      "Walton Goggins"
+    ],
+    "runtime": 56,
+    "rating": 8.3,
+    "trailer": "7h8zJHywjAw"
+  },
+  {
+    "id": "tt15398776",
+    "name": "Oppenheimer",
+    "type": "movie",
+    "year": 2023,
+    "released": "2023-07-21T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "description": "A dramatization of the life story of J. Robert Oppenheimer, the physicist who had a large hand in the development of the atomic bombs that brought an end to World War II.",
+    "director": "Christopher Nolan",
+    "cast": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon"
+    ],
+    "runtime": 181,
+    "rating": 8.2,
+    "trailer": "qiuSBWVdgLI"
+  },
+  {
+    "id": "tt4574334",
+    "name": "Stranger Things",
+    "type": "series",
+    "year": 2016,
+    "released": "2016-07-15T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "description": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.",
+    "director": "",
+    "cast": [
+      "Millie Bobby Brown",
+      "Finn Wolfhard",
+      "Winona Ryder"
+    ],
+    "runtime": 65,
+    "rating": 8.6,
+    "trailer": "mnd7sFt5c3A"
+  },
+  {
+    "id": "tt0816692",
+    "name": "Interstellar",
+    "type": "movie",
+    "year": 2014,
+    "released": "2014-11-07T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity.",
+    "director": "Christopher Nolan",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain"
+    ],
+    "runtime": 169,
+    "rating": 8.7,
+    "trailer": "LY19rHKAaAg"
+  },
+  {
+    "id": "tt11126994",
+    "name": "Arcane",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-11-06T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions.",
+    "director": "",
+    "cast": [
+      "Kevin Alejandro",
+      "Hailee Steinfeld",
+      "Ella Purnell"
+    ],
+    "runtime": 41,
+    "rating": 9,
+    "trailer": "W4gLFBNGgiY"
+  },
+  {
+    "id": "tt15239678",
+    "name": "Dune: Part Two",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-03-01T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the universe, he endeavors to prevent a terrible fu...",
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson"
+    ],
+    "runtime": 167,
+    "rating": 8.4,
+    "trailer": "U2Qp5pL3ovA"
+  },
+  {
+    "id": "tt14452776",
+    "name": "The Bear",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-06-23T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "description": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
+    "director": "",
+    "cast": [
+      "Jeremy Allen White",
+      "Ebon Moss-Bachrach",
+      "Ayo Edebiri"
+    ],
+    "runtime": 35,
+    "rating": 8.5,
+    "trailer": "WBlIUsFEnsw"
+  },
+  {
+    "id": "tt1856101",
+    "name": "Blade Runner 2049",
+    "type": "movie",
+    "year": 2017,
+    "released": "2017-10-06T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Harrison Ford",
+      "Ryan Gosling",
+      "Ana de Armas"
+    ],
+    "runtime": 164,
+    "rating": 8,
+    "trailer": "geFtxCSz8xI"
+  },
+  {
+    "id": "tt0944947",
+    "name": "Game of Thrones",
+    "type": "series",
+    "year": 2011,
+    "released": "2011-04-17T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "description": "Nine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir.",
+    "director": "",
+    "cast": [
+      "Emilia Clarke",
+      "Peter Dinklage",
+      "Kit Harington"
+    ],
+    "runtime": 57,
+    "rating": 9.2,
+    "trailer": "KPLWWIOCOOQ"
+  },
+  {
+    "id": "tt23849204",
+    "name": "12th Fail",
+    "type": "movie",
+    "year": 2023,
+    "released": "2023-10-27T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "description": "The real-life story of IPS Officer Manoj Kumar Sharma and IRS Officer Shraddha Joshi.",
+    "director": "Vidhu Vinod Chopra",
+    "cast": [
+      "Vikrant Massey",
+      "Harish Khanna",
+      "Geeta Agrawal Sharma"
+    ],
+    "runtime": 146,
+    "rating": 8.7,
+    "trailer": "KjbtuqENvVE"
+  },
+  {
+    "id": "tt1190634",
+    "name": "The Boys",
+    "type": "series",
+    "year": 2019,
+    "released": "2019-07-26T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "description": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+    "director": "",
+    "cast": [
+      "Karl Urban",
+      "Jack Quaid",
+      "Antony Starr"
+    ],
+    "runtime": 64,
+    "rating": 8.5,
+    "trailer": "tcrNsIaQkb4"
+  },
+  {
+    "id": "tt17526714",
+    "name": "The Substance",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-09-20T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "description": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself.",
+    "director": "Coralie Fargeat",
+    "cast": [
+      "Demi Moore",
+      "Margaret Qualley",
+      "Dennis Quaid"
+    ],
+    "runtime": 142,
+    "rating": 7.2,
+    "trailer": "lR5nlovVgvQ"
+  },
+  {
+    "id": "tt11198330",
+    "name": "House of the Dragon",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-08-21T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+    "director": "",
+    "cast": [
+      "Matt Smith",
+      "Emma D&apos;Arcy",
+      "Olivia Cooke"
+    ],
+    "runtime": 60,
+    "rating": 8.2,
+    "trailer": "DotnJ7tTA34"
+  },
+  {
+    "id": "tt6751668",
+    "name": "Parasite",
+    "type": "movie",
+    "year": 2019,
+    "released": "2019-11-08T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+    "director": "Bong Joon Ho",
+    "cast": [
+      "Song Kang-ho",
+      "Lee Sun-kyun",
+      "Cho Yeo-jeong"
+    ],
+    "runtime": 133,
+    "rating": 8.5,
+    "trailer": "bM9QabAojCg"
+  },
+  {
+    "id": "tt0903747",
+    "name": "Breaking Bad",
+    "type": "series",
+    "year": 2008,
+    "released": "2008-01-20T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future.",
+    "director": "",
+    "cast": [
+      "Bryan Cranston",
+      "Aaron Paul",
+      "Anna Gunn"
+    ],
+    "runtime": 49,
+    "rating": 9.5,
+    "trailer": "VFkjBy2b50Q"
+  },
+  {
+    "id": "tt2582802",
+    "name": "Whiplash",
+    "type": "movie",
+    "year": 2014,
+    "released": "2014-10-15T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+    "director": "Damien Chazelle",
+    "cast": [
+      "Miles Teller",
+      "J.K. Simmons",
+      "Melissa Benoist"
+    ],
+    "runtime": 107,
+    "rating": 8.5,
+    "trailer": "Q7kZy3T6vRM"
+  },
+  {
+    "id": "tt2442560",
+    "name": "Peaky Blinders",
+    "type": "series",
+    "year": 2013,
+    "released": "2014-09-30T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "A gangster family epic set in 1919 Birmingham, England; centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+    "director": "",
+    "cast": [
+      "Cillian Murphy",
+      "Paul Anderson",
+      "Sophie Rundle"
+    ],
+    "runtime": 59,
+    "rating": 8.7,
+    "trailer": "EM12mcTEI88"
+  },
+  {
+    "id": "tt0068646",
+    "name": "The Godfather",
+    "type": "movie",
+    "year": 1972,
+    "released": "1972-03-24T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+    "director": "Francis Ford Coppola",
+    "cast": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan"
+    ],
+    "runtime": 175,
+    "rating": 9.2,
+    "trailer": "Ew9ngL1GZvs"
+  },
+  {
+    "id": "tt0088763",
+    "name": "Back to the Future",
+    "type": "movie",
+    "year": 1985,
+    "released": "1985-07-03T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "description": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.",
+    "director": "Robert Zemeckis",
+    "cast": [
+      "Michael J. Fox",
+      "Christopher Lloyd",
+      "Lea Thompson"
+    ],
+    "runtime": 116,
+    "rating": 8.5,
+    "trailer": "ez6WQ7IX72U"
+  },
+  {
+    "id": "tt0108778",
+    "name": "Friends",
+    "type": "series",
+    "year": 1994,
+    "released": "1994-09-22T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "description": "The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+    "director": "",
+    "cast": [
+      "Jennifer Aniston",
+      "Courteney Cox",
+      "Lisa Kudrow"
+    ],
+    "runtime": 22,
+    "rating": 8.8,
+    "trailer": "H29XSxoKp80"
+  },
+  {
+    "id": "tt0109830",
+    "name": "Forrest Gump",
+    "type": "movie",
+    "year": 1994,
+    "released": "1994-07-06T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "description": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+    "director": "Robert Zemeckis",
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Gary Sinise"
+    ],
+    "runtime": 142,
+    "rating": 8.8,
+    "trailer": "0jKUpBmYO1Q"
+  },
+  {
+    "id": "tt0110912",
+    "name": "Pulp Fiction",
+    "type": "movie",
+    "year": 1994,
+    "released": "1994-10-14T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "director": "Quentin Tarantino",
+    "cast": [
+      "John Travolta",
+      "Uma Thurman",
+      "Samuel L. Jackson"
+    ],
+    "runtime": 154,
+    "rating": 8.8,
+    "trailer": "tGpTpVyI_OQ"
+  },
+  {
+    "id": "tt0111161",
+    "name": "The Shawshank Redemption",
+    "type": "movie",
+    "year": 1994,
+    "released": "1994-10-14T00:00:00.000Z",
+    "genres": [
+      "Drama"
+    ],
+    "description": "After a banker is sentenced to life in Shawshank Prison, he forms an unlikely friendship with a seasoned inmate and clings to hope amid cruelty and corruption.",
+    "director": "Frank Darabont",
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman",
+      "Bob Gunton"
+    ],
+    "runtime": 142,
+    "rating": 9.3,
+    "trailer": "PLl99DlL6b4"
+  },
+  {
+    "id": "tt0120737",
+    "name": "The Lord of the Rings: The Fellowship of the Ring",
+    "type": "movie",
+    "year": 2001,
+    "released": "2001-12-19T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "description": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+    "director": "Peter Jackson",
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Orlando Bloom"
+    ],
+    "runtime": 179,
+    "rating": 8.9,
+    "trailer": "_nZdmwHrcnw"
+  },
+  {
+    "id": "tt0120815",
+    "name": "Saving Private Ryan",
+    "type": "movie",
+    "year": 1998,
+    "released": "1998-07-24T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+    "director": "Steven Spielberg",
+    "cast": [
+      "Tom Hanks",
+      "Matt Damon",
+      "Tom Sizemore"
+    ],
+    "runtime": 169,
+    "rating": 8.6,
+    "trailer": "y4SA9yUDgW8"
+  },
+  {
+    "id": "tt0133093",
+    "name": "The Matrix",
+    "type": "movie",
+    "year": 1999,
+    "released": "1999-03-31T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "description": "A computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI.",
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne",
+      "Carrie-Anne Moss"
+    ],
+    "runtime": 136,
+    "rating": 8.7,
+    "trailer": "FVI84Dfx2-I"
+  },
+  {
+    "id": "tt0137523",
+    "name": "Fight Club",
+    "type": "movie",
+    "year": 1999,
+    "released": "1999-10-15T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+    "director": "David Fincher",
+    "cast": [
+      "Brad Pitt",
+      "Edward Norton",
+      "Meat Loaf"
+    ],
+    "runtime": 139,
+    "rating": 8.8,
+    "trailer": "dfeUzm6KF4g"
+  },
+  {
+    "id": "tt0141842",
+    "name": "The Sopranos",
+    "type": "series",
+    "year": 1999,
+    "released": "1999-01-10T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "New Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling.",
+    "director": "",
+    "cast": [
+      "James Gandolfini",
+      "Lorraine Bracco",
+      "Edie Falco"
+    ],
+    "runtime": 54,
+    "rating": 9.2,
+    "trailer": "Q8cBFvpqmH0"
+  },
+  {
+    "id": "tt0245429",
+    "name": "Spirited Away",
+    "type": "movie",
+    "year": 2003,
+    "released": "2003-03-28T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches and spirits, and where humans are changed into beasts.",
+    "director": "Hayao Miyazaki",
+    "cast": [
+      "Miyu Irino",
+      "Rumi Hiiragi",
+      "Mari Natsuki"
+    ],
+    "runtime": 125,
+    "rating": 8.6,
+    "trailer": "GAp2_0JJskk"
+  },
+  {
+    "id": "tt0248126",
+    "name": "Kabhi Khushi Kabhie Gham...",
+    "type": "movie",
+    "year": 2001,
+    "released": "2001-12-14T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Musical",
+      "Romance"
+    ],
+    "description": "After marrying a poor woman, rich Rahul is disowned by his father and moves to London to build a new life. Years later, his now-grown younger brother Rohan embarks on a mission to bring Rahul back home and reunite the family.",
+    "director": "Karan Johar",
+    "cast": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Amitabh Bachchan"
+    ],
+    "runtime": 209,
+    "rating": 7.5,
+    "trailer": "7uY1JbWZKPA"
+  },
+  {
+    "id": "tt0347149",
+    "name": "Howl's Moving Castle",
+    "type": "movie",
+    "year": 2005,
+    "released": "2005-06-17T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "description": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle.",
+    "director": "Hayao Miyazaki",
+    "cast": [
+      "Chieko Baisho",
+      "Takuya Kimura",
+      "Tatsuya Gashûin"
+    ],
+    "runtime": 119,
+    "rating": 8.2,
+    "trailer": "ARCQf2CEr8k"
+  },
+  {
+    "id": "tt0384766",
+    "name": "Rome",
+    "type": "series",
+    "year": 2005,
+    "released": "2005-08-28T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance"
+    ],
+    "description": "The lives of both illustrious and ordinary Romans in the last days of the Roman Republic.",
+    "director": "",
+    "cast": [
+      "Kevin McKidd",
+      "Ray Stevenson",
+      "Polly Walker"
+    ],
+    "runtime": 52,
+    "rating": 8.7,
+    "trailer": "rtUQqiIa0oI"
+  },
+  {
+    "id": "tt0386676",
+    "name": "The Office",
+    "type": "series",
+    "year": 2005,
+    "released": "2005-03-24T00:00:00.000Z",
+    "genres": [
+      "Comedy"
+    ],
+    "description": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance.",
+    "director": "",
+    "cast": [
+      "Steve Carell",
+      "Jenna Fischer",
+      "John Krasinski"
+    ],
+    "runtime": 22,
+    "rating": 9,
+    "trailer": "-C2z-nshFts"
+  },
+  {
+    "id": "tt0388629",
+    "name": "One Piece",
+    "type": "series",
+    "year": 1999,
+    "released": "1999-10-20T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+    "director": "",
+    "cast": [
+      "Mayumi Tanaka",
+      "Akemi Okamura",
+      "Kazuya Nakai"
+    ],
+    "runtime": 25,
+    "rating": 9,
+    "trailer": "1KMcoJBMWE4"
+  },
+  {
+    "id": "tt0407887",
+    "name": "The Departed",
+    "type": "movie",
+    "year": 2006,
+    "released": "2006-10-06T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+    "director": "Martin Scorsese",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Jack Nicholson"
+    ],
+    "runtime": 151,
+    "rating": 8.5,
+    "trailer": "r-MiSNsCdQ4"
+  },
+  {
+    "id": "tt0411008",
+    "name": "Lost",
+    "type": "series",
+    "year": 2004,
+    "released": "2004-09-22T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "description": "The survivors of a plane crash are forced to work together in order to survive on a seemingly deserted tropical island.",
+    "director": "",
+    "cast": [
+      "Naveen Andrews",
+      "Matthew Fox",
+      "Jorge Garcia"
+    ],
+    "runtime": 44,
+    "rating": 8.3,
+    "trailer": "KTu8iDynwNc"
+  },
+  {
+    "id": "tt0455275",
+    "name": "Prison Break",
+    "type": "series",
+    "year": 2005,
+    "released": "2005-08-29T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
+    "director": "",
+    "cast": [
+      "Dominic Purcell",
+      "Wentworth Miller",
+      "Amaury Nolasco"
+    ],
+    "runtime": 45,
+    "rating": 8.3,
+    "trailer": "AL9zLctDJaU"
+  },
+  {
+    "id": "tt0468569",
+    "name": "The Dark Knight",
+    "type": "movie",
+    "year": 2008,
+    "released": "2008-07-18T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+    "director": "Christopher Nolan",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Aaron Eckhart"
+    ],
+    "runtime": 152,
+    "rating": 9.1,
+    "trailer": "_PZpmTj1Q8Q"
+  },
+  {
+    "id": "tt0810819",
+    "name": "The Danish Girl",
+    "type": "movie",
+    "year": 2016,
+    "released": "2016-01-22T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "description": "A love story loosely inspired by the lives of Danish artists Lili Elbe and Gerda Wegener. Lili and Gerda's marriage and work evolve as they navigate Lili's groundbreaking journey as a transgender pioneer.",
+    "director": "Tom Hooper",
+    "cast": [
+      "Eddie Redmayne",
+      "Alicia Vikander",
+      "Amber Heard"
+    ],
+    "runtime": 119,
+    "rating": 7.1,
+    "trailer": "v3qEphMRGIc"
+  },
+  {
+    "id": "tt0993846",
+    "name": "The Wolf of Wall Street",
+    "type": "movie",
+    "year": 2013,
+    "released": "2013-12-25T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Crime"
+    ],
+    "description": "Based on the true story of Jordan Belfort, from his rise to a wealthy stock-broker living the high life to his fall involving crime, corruption and the federal government.",
+    "director": "Martin Scorsese",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Jonah Hill",
+      "Margot Robbie"
+    ],
+    "runtime": 180,
+    "rating": 8.2,
+    "trailer": "Slj4-Sv-YNA"
+  },
+  {
+    "id": "tt10078772",
+    "name": "Flight Risk",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-01-24T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A pilot transports an Air Marshal accompanying a fugitive to trial. As they cross the Alaskan wilderness, tensions soar and trust is tested, as not everyone on board is who they seem.",
+    "director": "Mel Gibson",
+    "cast": [
+      "Michelle Dockery",
+      "Mark Wahlberg",
+      "Topher Grace"
+    ],
+    "runtime": 91,
+    "rating": 5.2,
+    "trailer": "uaodj8Myt3A"
+  },
+  {
+    "id": "tt10298840",
+    "name": "Strange World",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-11-23T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "The legendary Clades are a family of explorers whose differences threaten to topple their latest and most crucial mission.",
+    "director": "Don Hall, Qui Nguyen",
+    "cast": [
+      "Jake Gyllenhaal",
+      "Dennis Quaid",
+      "Jaboukie Young-White"
+    ],
+    "runtime": 102,
+    "rating": 5.7,
+    "trailer": "jP3Ea3sMiUE"
+  },
+  {
+    "id": "tt10698680",
+    "name": "K.G.F: Chapter 2",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-04-13T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "In the blood-soaked Kolar Gold Fields, Rocky's name strikes fear into his foes, while the government sees him as a threat to law and order. Rocky must battle threats from all sides for unchallenged supremacy.",
+    "director": "Prashanth Neel",
+    "cast": [
+      "Yash",
+      "Sanjay Dutt",
+      "Raveena Tandon"
+    ],
+    "runtime": 168,
+    "rating": 8.2,
+    "trailer": "Qah9sSIXJqk"
+  },
+  {
+    "id": "tt10919420",
+    "name": "Squid Game",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-09-17T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games. A tempting prize awaits, but with deadly high stakes.",
+    "director": "",
+    "cast": [
+      "Lee Jung-jae",
+      "Wi Ha-joon",
+      "Jeon Young-soo"
+    ],
+    "runtime": 59,
+    "rating": 7.9,
+    "trailer": "oqxAJKy0ii4"
+  },
+  {
+    "id": "tt1130884",
+    "name": "Shutter Island",
+    "type": "movie",
+    "year": 2010,
+    "released": "2010-02-19T00:00:00.000Z",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "description": "Two US marshals are sent to a mental institution on an inhospitable island in order to investigate the disappearance of a patient.",
+    "director": "Martin Scorsese",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Emily Mortimer",
+      "Mark Ruffalo"
+    ],
+    "runtime": 138,
+    "rating": 8.2,
+    "trailer": "qdPw9x9h5CY"
+  },
+  {
+    "id": "tt11389872",
+    "name": "Kingdom of the Planet of the Apes",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-05-10T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "Many years after the reign of Caesar, a young ape goes on a journey that will lead him to question everything he's been taught about the past and make choices that will define a future for apes and humans alike.",
+    "director": "Wes Ball",
+    "cast": [
+      "Owen Teague",
+      "Freya Allan",
+      "Kevin Durand"
+    ],
+    "runtime": 145,
+    "rating": 6.8,
+    "trailer": "Tg1FesR8X90"
+  },
+  {
+    "id": "tt1160419",
+    "name": "Dune",
+    "type": "movie",
+    "year": 2021,
+    "released": "2021-10-22T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Timothée Chalamet",
+      "Rebecca Ferguson",
+      "Zendaya"
+    ],
+    "runtime": 155,
+    "rating": 8,
+    "trailer": "w0HgHet0sxg"
+  },
+  {
+    "id": "tt11685912",
+    "name": "Outer Range",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-04-15T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "description": "A rancher fighting for his land and family discovers an unfathomable mystery at the edge of Wyoming's wilderness.",
+    "director": "",
+    "cast": [
+      "Josh Brolin",
+      "Tamara Podemski",
+      "Imogen Poots"
+    ],
+    "runtime": 52,
+    "rating": 7.1,
+    "trailer": "8UkDdTMZh14"
+  },
+  {
+    "id": "tt1262426",
+    "name": "Wicked",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-11-22T00:00:00.000Z",
+    "genres": [
+      "Fantasy",
+      "Musical",
+      "Romance"
+    ],
+    "description": "Elphaba, a young woman ridiculed for her green skin, and Galinda, a popular girl, become friends at Shiz University in the Land of Oz. After an encounter with the Wonderful Wizard of Oz, their friendship reaches a crossroads.",
+    "director": "Jon M. Chu",
+    "cast": [
+      "Cynthia Erivo",
+      "Ariana Grande",
+      "Jeff Goldblum"
+    ],
+    "runtime": 162,
+    "rating": 7.3,
+    "trailer": "pqi45Qhq3CI"
+  },
+  {
+    "id": "tt1305826",
+    "name": "Adventure Time",
+    "type": "series",
+    "year": 2010,
+    "released": "2010-04-05T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "A 12-year-old boy and his best friend, a wise 28-year-old dog with magical powers, go on a series of surreal adventures in a remote future.",
+    "director": "",
+    "cast": [
+      "John DiMaggio",
+      "Jeremy Shada",
+      "Tom Kenny"
+    ],
+    "runtime": 10,
+    "rating": 8.7,
+    "trailer": "dQX4tS9JSj8"
+  },
+  {
+    "id": "tt13159924",
+    "name": "Gen V",
+    "type": "series",
+    "year": 2023,
+    "released": "2023-09-29T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "From the world of \"The Boys\" comes \"Gen V,\" which explores the first generation of superheroes to know that their super powers are from Compound V. These heroes put their physical and moral boundaries to the test competing for the...",
+    "director": "",
+    "cast": [
+      "Jaz Sinclair",
+      "Lizze Broadway",
+      "Maddie Phillips"
+    ],
+    "runtime": 47,
+    "rating": 7.6,
+    "trailer": "uhjJ5brX-bY"
+  },
+  {
+    "id": "tt13207736",
+    "name": "Monster",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-09-21T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "description": "This true-crime anthology series delivers a multi-layered psychological study of individuals whose extreme actions shocked society.",
+    "director": "",
+    "cast": [
+      "Charlie Hunnam",
+      "Vicky Krieps",
+      "Evan Peters"
+    ],
+    "runtime": 52,
+    "rating": 7.7,
+    "trailer": "1PgKjIosF50"
+  },
+  {
+    "id": "tt1321510",
+    "name": "In the Heights",
+    "type": "movie",
+    "year": 2021,
+    "released": "2021-06-11T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Musical",
+      "Romance"
+    ],
+    "description": "In Washington Heights, a sympathetic New York bodega owner saves every penny every day as he imagines and sings about a better life.",
+    "director": "Jon M. Chu",
+    "cast": [
+      "Anthony Ramos",
+      "Corey Hawkins",
+      "Leslie Grace"
+    ],
+    "runtime": 143,
+    "rating": 7.2,
+    "trailer": "lCYrqpng9QA"
+  },
+  {
+    "id": "tt13406094",
+    "name": "The White Lotus",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-07-11T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "The exploits of various guests and employees of a luxury resort over the span of a week.",
+    "director": "",
+    "cast": [
+      "Jon Gries",
+      "Natasha Rothwell",
+      "Jennifer Coolidge"
+    ],
+    "runtime": 61,
+    "rating": 8,
+    "trailer": "TGLq7_MonZ4"
+  },
+  {
+    "id": "tt13622776",
+    "name": "Ahsoka",
+    "type": "series",
+    "year": 2023,
+    "released": "2023-08-22T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "After the fall of the Galactic Empire, former Jedi Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+    "director": "",
+    "cast": [
+      "Rosario Dawson",
+      "Natasha Liu Bordizzo",
+      "Mary Elizabeth Winstead"
+    ],
+    "runtime": 45,
+    "rating": 7.4,
+    "trailer": "J_1EXWNETiI"
+  },
+  {
+    "id": "tt1375666",
+    "name": "Inception",
+    "type": "movie",
+    "year": 2010,
+    "released": "2010-07-16T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+    "director": "Christopher Nolan",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page"
+    ],
+    "runtime": 148,
+    "rating": 8.8,
+    "trailer": "cdx31ak4KbQ"
+  },
+  {
+    "id": "tt1392190",
+    "name": "Mad Max: Fury Road",
+    "type": "movie",
+    "year": 2015,
+    "released": "2015-05-15T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshipper and a drifter named Max.",
+    "director": "George Miller",
+    "cast": [
+      "Tom Hardy",
+      "Charlize Theron",
+      "Nicholas Hoult"
+    ],
+    "runtime": 121,
+    "rating": 8.1,
+    "trailer": "MonFNCgK4WE"
+  },
+  {
+    "id": "tt14186672",
+    "name": "Landman",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-11-17T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Western"
+    ],
+    "description": "A modern-day tale of fortune seeking in the world of West Texas oil rigs.",
+    "director": "",
+    "cast": [
+      "Billy Bob Thornton",
+      "Ali Larter",
+      "Demi Moore"
+    ],
+    "runtime": 55,
+    "rating": 8.2,
+    "trailer": "wXzhEhCOlnM"
+  },
+  {
+    "id": "tt14230458",
+    "name": "Poor Things",
+    "type": "movie",
+    "year": 2023,
+    "released": "2023-12-22T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "description": "An account of the fantastical evolution of Bella Baxter, a young woman brought back to life by the brilliant and unorthodox scientist Dr. Godwin Baxter.",
+    "director": "Yorgos Lanthimos",
+    "cast": [
+      "Emma Stone",
+      "Mark Ruffalo",
+      "Willem Dafoe"
+    ],
+    "runtime": 141,
+    "rating": 7.7,
+    "trailer": "-EfYJWRw2FM"
+  },
+  {
+    "id": "tt14824600",
+    "name": "The Lord of the Rings: The War of the Rohirrim",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-12-13T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the H...",
+    "director": "Kenji Kamiyama",
+    "cast": [
+      "Brian Cox",
+      "Gaia Wise",
+      "Miranda Otto"
+    ],
+    "runtime": 134,
+    "rating": 6.3,
+    "trailer": "9FlsJqDox5M"
+  },
+  {
+    "id": "tt1517268",
+    "name": "Barbie",
+    "type": "movie",
+    "year": 2023,
+    "released": "2023-07-21T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "description": "Barbie and Ken are having the time of their lives in the seemingly perfect world of Barbie Land. However, when they get a chance to go to the outside world, they soon discover the joys and perils of living among regular humans.",
+    "director": "Greta Gerwig",
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "Issa Rae"
+    ],
+    "runtime": 114,
+    "rating": 6.8,
+    "trailer": "Y1IgAEejvqM"
+  },
+  {
+    "id": "tt1520211",
+    "name": "The Walking Dead",
+    "type": "series",
+    "year": 2010,
+    "released": "2010-10-31T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "description": "Sheriff Deputy Rick Grimes wakes up from a coma to learn the world is in ruins and must lead a group of survivors to stay alive.",
+    "director": "",
+    "cast": [
+      "Andrew Lincoln",
+      "Norman Reedus",
+      "Melissa McBride"
+    ],
+    "runtime": 46,
+    "rating": 8.1,
+    "trailer": "cu2ApTImBKc"
+  },
+  {
+    "id": "tt15327088",
+    "name": "Kantara",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-09-30T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "When greed paves the way for betrayal, scheming and murder, a young tribal reluctantly dons the traditions of his ancestors to seek justice.",
+    "director": "Rishab Shetty",
+    "cast": [
+      "Rishab Shetty",
+      "Kishore Kumar G.",
+      "Achyuth Kumar"
+    ],
+    "runtime": 147,
+    "rating": 8.1
+  },
+  {
+    "id": "tt1534360",
+    "name": "Ezel",
+    "type": "series",
+    "year": 2009,
+    "released": "2009-09-28T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "Betrayed by his trusted friends and the woman he loved, Ömer Uçar returns as Ezel to exact his vengeance.",
+    "director": "",
+    "cast": [
+      "Kenan Imirzalioglu",
+      "Cansu Dere",
+      "Yigit Özsener"
+    ],
+    "runtime": 90,
+    "rating": 8.6,
+    "trailer": "Srsysu9vtEM"
+  },
+  {
+    "id": "tt15354916",
+    "name": "Jawan",
+    "type": "movie",
+    "year": 2023,
+    "released": "2023-09-07T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A prison warden recruits inmates to commit outrageous crimes that shed light on corruption and injustice - and that lead him to an unexpected reunion.",
+    "director": "Atlee",
+    "cast": [
+      "Shah Rukh Khan",
+      "Nayanthara",
+      "Vijay Sethupathi"
+    ],
+    "runtime": 169,
+    "rating": 6.9,
+    "trailer": "MWOlnZSnXJo"
+  },
+  {
+    "id": "tt1745960",
+    "name": "Top Gun: Maverick",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-05-27T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "description": "The story involves Maverick confronting his past while training a group of younger Top Gun graduates, including the son of his deceased best friend, for a dangerous mission.",
+    "director": "Joseph Kosinski",
+    "cast": [
+      "Tom Cruise",
+      "Jennifer Connelly",
+      "Miles Teller"
+    ],
+    "runtime": 131,
+    "rating": 8.2,
+    "trailer": "Klc__shdj88"
+  },
+  {
+    "id": "tt1825683",
+    "name": "Black Panther",
+    "type": "movie",
+    "year": 2018,
+    "released": "2018-02-16T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "T'Challa, heir to the hidden but advanced kingdom of Wakanda, must step forward to lead his people into a new future and must confront a challenger from his country's past.",
+    "director": "Ryan Coogler",
+    "cast": [
+      "Chadwick Boseman",
+      "Michael B. Jordan",
+      "Lupita Nyong&apos;o"
+    ],
+    "runtime": 135,
+    "rating": 7.3,
+    "trailer": "xjDjIWPwcPU"
+  },
+  {
+    "id": "tt20215234",
+    "name": "Conclave",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-10-25T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "description": "When Cardinal Lawrence is tasked with leading the selection of a new Pope, he finds himself in a web of conspiracy and intrigue that could shake the very foundations of the Catholic Church.",
+    "director": "Edward Berger",
+    "cast": [
+      "Ralph Fiennes",
+      "Stanley Tucci",
+      "John Lithgow"
+    ],
+    "runtime": 120,
+    "rating": 7.4,
+    "trailer": "t915aZmyEBg"
+  },
+  {
+    "id": "tt2049403",
+    "name": "Beetlejuice Beetlejuice",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-09-06T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "description": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Beetlejuice, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Af...",
+    "director": "Tim Burton",
+    "cast": [
+      "Michael Keaton",
+      "Winona Ryder",
+      "Catherine O&apos;Hara"
+    ],
+    "runtime": 105,
+    "rating": 6.6,
+    "trailer": "xnbAxOEiMis"
+  },
+  {
+    "id": "tt2085059",
+    "name": "Black Mirror",
+    "type": "series",
+    "year": 2011,
+    "released": "2011-12-04T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Featuring stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder...",
+    "director": "",
+    "cast": [
+      "Anjana Vasan",
+      "Cristin Milioti",
+      "Jesse Plemons"
+    ],
+    "runtime": 59,
+    "rating": 8.7,
+    "trailer": "1iqra1ojEvM"
+  },
+  {
+    "id": "tt2096673",
+    "name": "Inside Out",
+    "type": "movie",
+    "year": 2015,
+    "released": "2015-06-19T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "After a young girl is uprooted from her Midwest life and moved to San Francisco, her emotions conflict on how best to navigate her new reality.",
+    "director": "Ronnie Del Carmen, Pete Docter",
+    "cast": [
+      "Amy Poehler",
+      "Bill Hader",
+      "Lewis Black"
+    ],
+    "runtime": 95,
+    "rating": 8.1,
+    "trailer": "1HFv47QHWJU"
+  },
+  {
+    "id": "tt22022452",
+    "name": "Inside Out 2",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-06-14T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "A sequel that features Riley entering puberty and experiencing brand new, more complex emotions as a result. As Riley tries to adapt to her teenage years, her old emotions try to adapt to the possibility of being replaced.",
+    "director": "Kelsey Mann",
+    "cast": [
+      "Amy Poehler",
+      "Maya Hawke",
+      "Kensington Tallman"
+    ],
+    "runtime": 97,
+    "rating": 7.5,
+    "trailer": "u69y5Ie519M"
+  },
+  {
+    "id": "tt2356777",
+    "name": "True Detective",
+    "type": "series",
+    "year": 2014,
+    "released": "2014-01-12T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Anthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law.",
+    "director": "",
+    "cast": [
+      "Vince Vaughn",
+      "Colin Farrell",
+      "Rachel McAdams"
+    ],
+    "runtime": 61,
+    "rating": 8.8,
+    "trailer": "fVQUcaO4AvE"
+  },
+  {
+    "id": "tt2372162",
+    "name": "Orange Is the New Black",
+    "type": "series",
+    "year": 2013,
+    "released": "2013-07-11T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Convicted of a decade-old crime of transporting drug money, ordinarily law-abiding Piper Chapman is sentenced to 18 months behind bars and quickly discovers the realities of life-changing prison time.",
+    "director": "",
+    "cast": [
+      "Taylor Schilling",
+      "Danielle Brooks",
+      "Taryn Manning"
+    ],
+    "runtime": 60,
+    "rating": 8,
+    "trailer": "vY0qzXi5oJg"
+  },
+  {
+    "id": "tt2382320",
+    "name": "No Time to Die",
+    "type": "movie",
+    "year": 2021,
+    "released": "2021-10-08T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "description": "James Bond has left active service. His peace is short-lived when Felix Leiter, an old friend from the CIA, turns up asking for help, leading Bond onto the trail of a mysterious villain armed with dangerous new technology.",
+    "director": "Cary Joji Fukunaga",
+    "cast": [
+      "Daniel Craig",
+      "Ana de Armas",
+      "Rami Malek"
+    ],
+    "runtime": 163,
+    "rating": 7.3,
+    "trailer": "N_gD9-Oa0fg"
+  },
+  {
+    "id": "tt2560140",
+    "name": "Attack on Titan",
+    "type": "series",
+    "year": 2013,
+    "released": "2013-09-28T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "In a world where humanity shelters behind towering walls from man-eating Titans, a determined teen joins the elite Survey Corps to fight the giants and uncover the secrets of their origin.",
+    "director": "",
+    "cast": [
+      "Jessie James Grelle",
+      "Bryce Papenbrook",
+      "Trina Nishimura"
+    ],
+    "runtime": 25,
+    "rating": 9.1,
+    "trailer": "HJaUvV9Hwgs"
+  },
+  {
+    "id": "tt26744289",
+    "name": "Infested",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-04-26T00:00:00.000Z",
+    "genres": [
+      "Horror"
+    ],
+    "description": "Residents of a rundown French apartment building battle against an army of deadly, rapidly reproducing spiders.",
+    "director": "Sébastien Vanicek",
+    "cast": [
+      "Théo Christine",
+      "Sofia Lesaffre",
+      "Jérôme Niel"
+    ],
+    "runtime": 106,
+    "rating": 6.2,
+    "trailer": "LR-uiy20_zM"
+  },
+  {
+    "id": "tt2707408",
+    "name": "Narcos",
+    "type": "series",
+    "year": 2015,
+    "released": "2015-08-28T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years.",
+    "director": "",
+    "cast": [
+      "Pedro Pascal",
+      "Wagner Moura",
+      "Boyd Holbrook"
+    ],
+    "runtime": 52,
+    "rating": 8.7,
+    "trailer": "RNWAKZzgbp4"
+  },
+  {
+    "id": "tt2741602",
+    "name": "The Blacklist",
+    "type": "series",
+    "year": 2013,
+    "released": "2013-09-23T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "A new FBI profiler, Elizabeth Keen, has her entire life uprooted when a mysterious criminal, Raymond Reddington, who has eluded capture for decades, turns himself in and insists on speaking only to her.",
+    "director": "",
+    "cast": [
+      "James Spader",
+      "Megan Boone",
+      "Diego Klattenhoff"
+    ],
+    "runtime": 43,
+    "rating": 7.9,
+    "trailer": "JGBIimq1I3A"
+  },
+  {
+    "id": "tt28015403",
+    "name": "Heretic",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-11-08T00:00:00.000Z",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "description": "Two young Mormon women are drawn into a game of cat-and-mouse in the house of a strange man.",
+    "director": "Scott Beck, Bryan Woods",
+    "cast": [
+      "Hugh Grant",
+      "Sophie Thatcher",
+      "Chloe East"
+    ],
+    "runtime": 111,
+    "rating": 7,
+    "trailer": "jpWUOxRozZg"
+  },
+  {
+    "id": "tt2802850",
+    "name": "Fargo",
+    "type": "series",
+    "year": 2014,
+    "released": "2014-04-15T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "Various chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota.",
+    "director": "",
+    "cast": [
+      "Billy Bob Thornton",
+      "Martin Freeman",
+      "Allison Tolman"
+    ],
+    "runtime": 52,
+    "rating": 8.8,
+    "trailer": "FXIeYKlMA_0"
+  },
+  {
+    "id": "tt2861424",
+    "name": "Rick and Morty",
+    "type": "series",
+    "year": 2013,
+    "released": "2013-12-02T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures.",
+    "director": "",
+    "cast": [
+      "Chris Parnell",
+      "Spencer Grammer",
+      "Sarah Chalke"
+    ],
+    "runtime": 22,
+    "rating": 9,
+    "trailer": "WNhH00OIPP0"
+  },
+  {
+    "id": "tt2948356",
+    "name": "Zootopia",
+    "type": "movie",
+    "year": 2016,
+    "released": "2016-03-04T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "In a city of anthropomorphic animals, a rookie bunny cop and a cynical con artist fox must work together to uncover a conspiracy.",
+    "director": "Jared Bush, Byron Howard, Rich Moore",
+    "cast": [
+      "Ginnifer Goodwin",
+      "Jason Bateman",
+      "Idris Elba"
+    ],
+    "runtime": 109,
+    "rating": 8,
+    "trailer": "jWM0ct-OLsM"
+  },
+  {
+    "id": "tt3281548",
+    "name": "Little Women",
+    "type": "movie",
+    "year": 2019,
+    "released": "2019-12-25T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "description": "In 19th century Massachusetts, the March sisters--Meg, Jo, Beth, and Amy--on the threshold of womanhood, go through many ups and downs in life and endeavor to make important decisions about their futures.",
+    "director": "Greta Gerwig",
+    "cast": [
+      "Saoirse Ronan",
+      "Emma Watson",
+      "Florence Pugh"
+    ],
+    "runtime": 135,
+    "rating": 7.7,
+    "trailer": "AST2-4db4ic"
+  },
+  {
+    "id": "tt3566834",
+    "name": "A Minecraft Movie",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-04-04T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "Four misfits are suddenly pulled through a mysterious portal into a bizarre cubic wonderland that thrives on imagination. To get back home they'll have to master this world while embarking on a quest with an unexpected expert craf...",
+    "director": "Jared Hess",
+    "cast": [
+      "Jason Momoa",
+      "Jack Black",
+      "Sebastian Hansen"
+    ],
+    "runtime": null,
+    "rating": 5.6
+  },
+  {
+    "id": "tt3783958",
+    "name": "La La Land",
+    "type": "movie",
+    "year": 2016,
+    "released": "2016-12-25T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Music"
+    ],
+    "description": "When Sebastian, a pianist, and Mia, an actress, follow their passion and achieve success in their respective fields, they find themselves torn between their love for each other and their careers.",
+    "director": "Damien Chazelle",
+    "cast": [
+      "Ryan Gosling",
+      "Emma Stone",
+      "Rosemarie DeWitt"
+    ],
+    "runtime": 129,
+    "rating": 8,
+    "trailer": "Zfy4rGzZDes"
+  },
+  {
+    "id": "tt4786824",
+    "name": "The Crown",
+    "type": "series",
+    "year": 2016,
+    "released": "2016-11-04T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "description": "Follows the political rivalries and romances of Queen Elizabeth II's reign and the events that shaped Britain for the second half of the 20th century.",
+    "director": "",
+    "cast": [
+      "Claire Foy",
+      "Olivia Colman",
+      "Imelda Staunton"
+    ],
+    "runtime": 55,
+    "rating": 8.6,
+    "trailer": "JWtnJjn6ng0"
+  },
+  {
+    "id": "tt5074352",
+    "name": "Dangal",
+    "type": "movie",
+    "year": 2016,
+    "released": "2016-12-21T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Biography",
+      "Drama"
+    ],
+    "description": "Mahavir Singh Phogat, a former wrestler, decides to fulfill his dream of winning a gold medal for his country by training his daughters for the Commonwealth Games despite the existing social stigmas.",
+    "director": "Nitesh Tiwari",
+    "cast": [
+      "Aamir Khan",
+      "Sakshi Tanwar",
+      "Fatima Sana Shaikh"
+    ],
+    "runtime": 161,
+    "rating": 8.3,
+    "trailer": "x_7YlGv9u1g"
+  },
+  {
+    "id": "tt5180504",
+    "name": "The Witcher",
+    "type": "series",
+    "year": 2019,
+    "released": "2019-12-20T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often prove more wicked than beasts.",
+    "director": "Tomek Baginski",
+    "cast": [
+      "Freya Allan",
+      "Anya Chalotra",
+      "Eamon Farren"
+    ],
+    "runtime": 57,
+    "rating": 7.8,
+    "trailer": "eb90gqGYP9c"
+  },
+  {
+    "id": "tt5348176",
+    "name": "Barry",
+    "type": "series",
+    "year": 2018,
+    "released": "2018-03-25T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "description": "A hitman from the Midwest moves to Los Angeles and gets caught up in the city's theatre arts scene.",
+    "director": "",
+    "cast": [
+      "Bill Hader",
+      "Stephen Root",
+      "Sarah Goldberg"
+    ],
+    "runtime": 30,
+    "rating": 8.3,
+    "trailer": "BKaL8jiAGuI"
+  },
+  {
+    "id": "tt5687612",
+    "name": "Fleabag",
+    "type": "series",
+    "year": 2016,
+    "released": "2016-09-16T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "description": "Series adapted from the award-winning play about a young woman trying to cope with life in London whilst coming to terms with a recent tragedy.",
+    "director": "",
+    "cast": [
+      "Phoebe Waller-Bridge",
+      "Sian Clifford",
+      "Olivia Colman"
+    ],
+    "runtime": 25,
+    "rating": 8.7,
+    "trailer": "aX2ViKQFL_k"
+  },
+  {
+    "id": "tt5753856",
+    "name": "Dark",
+    "type": "series",
+    "year": 2017,
+    "released": "2017-12-01T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families.",
+    "director": "",
+    "cast": [
+      "Louis Hofmann",
+      "Karoline Eichhorn",
+      "Lisa Vicari"
+    ],
+    "runtime": 56,
+    "rating": 8.7,
+    "trailer": "ESEUoa-mz2c"
+  },
+  {
+    "id": "tt6263850",
+    "name": "Deadpool & Wolverine",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-07-26T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "Deadpool is offered a place in the Marvel Cinematic Universe by the Time Variance Authority, but instead recruits a variant of Wolverine to save his universe from extinction.",
+    "director": "Shawn Levy",
+    "cast": [
+      "Ryan Reynolds",
+      "Hugh Jackman",
+      "Emma Corrin"
+    ],
+    "runtime": 128,
+    "rating": 7.5,
+    "trailer": "Idh8n5XuYIA"
+  },
+  {
+    "id": "tt6710474",
+    "name": "Everything Everywhere All at Once",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-04-08T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "A middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save existence by exploring other universes and connecting with the lives she could have led.",
+    "director": "Daniel Kwan, Daniel Scheinert",
+    "cast": [
+      "Michelle Yeoh",
+      "Stephanie Hsu",
+      "Jamie Lee Curtis"
+    ],
+    "runtime": 140,
+    "rating": 7.7,
+    "trailer": "wxN1T1uxQ2g"
+  },
+  {
+    "id": "tt7366338",
+    "name": "Chernobyl",
+    "type": "series",
+    "year": 2019,
+    "released": "2019-05-06T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "History",
+      "Thriller"
+    ],
+    "description": "In April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months.",
+    "director": "",
+    "cast": [
+      "Jared Harris",
+      "Jessie Buckley",
+      "Stellan Skarsgård"
+    ],
+    "runtime": 65,
+    "rating": 9.3,
+    "trailer": "s9APLXM9Ei8"
+  },
+  {
+    "id": "tt7631058",
+    "name": "The Lord of the Rings: The Rings of Power",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-09-01T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "Epic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the Rings' follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil ...",
+    "director": "",
+    "cast": [
+      "Morfydd Clark",
+      "Charlie Vickers",
+      "Robert Aramayo"
+    ],
+    "runtime": 67,
+    "rating": 6.8,
+    "trailer": "x8UAUAuKNcU"
+  },
+  {
+    "id": "tt8178634",
+    "name": "RRR",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-03-25T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "A fearless warrior on a perilous mission comes face to face with a steely cop serving British forces in this epic saga set in pre-independent India.",
+    "director": "S.S. Rajamouli",
+    "cast": [
+      "N.T. Rama Rao Jr.",
+      "Ram Charan",
+      "Ajay Devgn"
+    ],
+    "runtime": 187,
+    "rating": 7.8,
+    "trailer": "i4pjiLGUTtk"
+  },
+  {
+    "id": "tt9140554",
+    "name": "Loki",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-06-09T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+    "director": "",
+    "cast": [
+      "Tom Hiddleston",
+      "Owen Wilson",
+      "Sophia Di Martino"
+    ],
+    "runtime": 49,
+    "rating": 8.2,
+    "trailer": "nW948Va-l10"
+  },
+  {
+    "id": "tt9288030",
+    "name": "Reacher",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-02-04T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
+    "director": "",
+    "cast": [
+      "Alan Ritchson",
+      "Maria Sten",
+      "Malcolm Goodwin"
+    ],
+    "runtime": 49,
+    "rating": 8,
+    "trailer": "GSycMV-_Csw"
+  },
+  {
+    "id": "tt45368240",
+    "name": "You Can See Everything",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-10-16T00:00:00.000Z",
+    "genres": [
+      "Documentary",
+      "Biography"
+    ],
+    "description": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
+    "director": "Nathan Fielder, Lance Oppenheim",
+    "cast": [
+      "Billy Evans",
+      "Nathan Fielder",
+      "Elizabeth Holmes"
+    ],
+    "runtime": 175,
+    "rating": 7.9,
+    "trailer": "IEx8D1Wb__U"
+  },
+  {
+    "id": "tt33764258",
+    "name": "The Odyssey",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-07-17T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+    "director": "Christopher Nolan",
+    "cast": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway"
+    ],
+    "runtime": 173,
+    "rating": 8.4,
+    "trailer": "AyIZ9tiiN8I"
+  },
+  {
+    "id": "tt4154796",
+    "name": "Avengers: Endgame",
+    "type": "movie",
+    "year": 2019,
+    "released": "2019-04-26T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+    "director": "Anthony Russo, Joe Russo",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo"
+    ],
+    "runtime": 181,
+    "rating": 8.4,
+    "trailer": "L2NAh3CIdig"
+  },
+  {
+    "id": "tt0099785",
+    "name": "Home Alone",
+    "type": "movie",
+    "year": 1990,
+    "released": "1990-11-16T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "description": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
+    "director": "Chris Columbus",
+    "cast": [
+      "Macaulay Culkin",
+      "Joe Pesci",
+      "Daniel Stern"
+    ],
+    "runtime": 103,
+    "rating": 7.8,
+    "trailer": "sptc2IcHnc4"
+  },
+  {
+    "id": "tt22084616",
+    "name": "Spider-Man: Brand New Day",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-07-31T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+    "director": "Destin Daniel Cretton",
+    "cast": [
+      "Tom Holland",
+      "Zendaya",
+      "Mark Ruffalo"
+    ],
+    "runtime": 145,
+    "rating": 8,
+    "trailer": "P3uI5sLosKU"
+  },
+  {
+    "id": "tt0314331",
+    "name": "Love Actually",
+    "type": "movie",
+    "year": 2003,
+    "released": "2003-11-14T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "description": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England.",
+    "director": "Richard Curtis",
+    "cast": [
+      "Hugh Grant",
+      "Martine McCutcheon",
+      "Liam Neeson"
+    ],
+    "runtime": 135,
+    "rating": 7.5,
+    "trailer": "r3mJrSA1x5s"
+  },
+  {
+    "id": "tt0097958",
+    "name": "National Lampoon's Christmas Vacation",
+    "type": "movie",
+    "year": 1989,
+    "released": "1989-12-01T00:00:00.000Z",
+    "genres": [
+      "Comedy"
+    ],
+    "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+    "director": "Jeremiah S. Chechik",
+    "cast": [
+      "Chevy Chase",
+      "Beverly D&apos;Angelo",
+      "Juliette Lewis"
+    ],
+    "runtime": 97,
+    "rating": 7.5,
+    "trailer": "tLVd4ipC5Lc"
+  },
+  {
+    "id": "tt34385689",
+    "name": "Paper Tiger",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-11-20T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+    "director": "James Gray",
+    "cast": [
+      "Adam Driver",
+      "Scarlett Johansson",
+      "Miles Teller"
+    ],
+    "runtime": 115,
+    "rating": 6.9,
+    "trailer": "dUxQ3ltEEwU"
+  },
+  {
+    "id": "tt0319343",
+    "name": "Elf",
+    "type": "movie",
+    "year": 2003,
+    "released": "2003-11-07T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "description": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+    "director": "Jon Favreau",
+    "cast": [
+      "Will Ferrell",
+      "James Caan",
+      "Bob Newhart"
+    ],
+    "runtime": 97,
+    "rating": 7.1,
+    "trailer": "14o38xfHlXc"
+  },
+  {
+    "id": "tt34890576",
+    "name": "Clayface",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-10-23T00:00:00.000Z",
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+    "director": "James Watkins",
+    "cast": [
+      "Tom Rhys Harries",
+      "Tim Faraday",
+      "Naomi Todd"
+    ],
+    "runtime": 109,
+    "rating": 7.4,
+    "trailer": "f7jlCqdtwdM"
+  },
+  {
+    "id": "tt2056785",
+    "name": "Wildwood",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-10-23T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+    "director": "Travis Knight",
+    "cast": [
+      "Peyton Elizabeth Lee",
+      "Jacob Tremblay",
+      "Carey Mulligan"
+    ],
+    "runtime": 132,
+    "rating": 8.7,
+    "trailer": "bJQGtSeLPII"
+  },
+  {
+    "id": "tt4154756",
+    "name": "Avengers: Infinity War",
+    "type": "movie",
+    "year": 2018,
+    "released": "2018-04-27T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+    "director": "Anthony Russo, Joe Russo",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Mark Ruffalo"
+    ],
+    "runtime": 149,
+    "rating": 8.4,
+    "trailer": "QwievZ1Tx-8"
+  },
+  {
+    "id": "tt10676052",
+    "name": "The Fantastic Four: First Steps",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-07-25T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "Forced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
+    "director": "Matt Shakman",
+    "cast": [
+      "Pedro Pascal",
+      "Vanessa Kirby",
+      "Ebon Moss-Bachrach"
+    ],
+    "runtime": 115,
+    "rating": 6.8,
+    "trailer": "LJa5wv93YGM"
+  },
+  {
+    "id": "tt0095016",
+    "name": "Die Hard",
+    "type": "movie",
+    "year": 1988,
+    "released": "1988-07-20T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "description": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper.",
+    "director": "John McTiernan",
+    "cast": [
+      "Bruce Willis",
+      "Alan Rickman",
+      "Bonnie Bedelia"
+    ],
+    "runtime": 132,
+    "rating": 8.2,
+    "trailer": "TotSHi0ViUc"
+  },
+  {
+    "id": "tt37969426",
+    "name": "The Muppet Show",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-02-04T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Music"
+    ],
+    "description": "Kermit and friends return in a modern take on their classic variety show format, mixing nostalgic charm with new comedy bits while staying true to the Muppets' timeless spirit.",
+    "director": "Alex Timbers",
+    "cast": [
+      "Bill Barretta",
+      "Dave Goelz",
+      "Eric Jacobson"
+    ],
+    "runtime": 32,
+    "rating": 8,
+    "trailer": "hSLE5Psfs6U"
+  },
+  {
+    "id": "tt0170016",
+    "name": "How the Grinch Stole Christmas",
+    "type": "movie",
+    "year": 2000,
+    "released": "2000-11-17T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "description": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town.",
+    "director": "Ron Howard",
+    "cast": [
+      "Jim Carrey",
+      "Taylor Momsen",
+      "Kelley"
+    ],
+    "runtime": 105,
+    "rating": 6.4,
+    "trailer": "UnyPPS1Z-Vs"
+  },
+  {
+    "id": "tt0457939",
+    "name": "The Holiday",
+    "type": "movie",
+    "year": 2006,
+    "released": "2006-12-08T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "description": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decide to swap houses for two weeks at Christmas - both trying to forget their troubled love lives, until love finds them anyway.",
+    "director": "Nancy Meyers",
+    "cast": [
+      "Kate Winslet",
+      "Cameron Diaz",
+      "Jude Law"
+    ],
+    "runtime": 136,
+    "rating": 7,
+    "trailer": "NLVLsyE4uUA"
+  },
+  {
+    "id": "tt37287335",
+    "name": "Obsession",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-05-15T00:00:00.000Z",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+    "director": "Curry Barker",
+    "cast": [
+      "Michael Johnston",
+      "Inde Navarrette",
+      "Cooper Tomlinson"
+    ],
+    "runtime": 109,
+    "rating": 7.8,
+    "trailer": "gMC8kkwbIQQ"
+  },
+  {
+    "id": "tt20969586",
+    "name": "Thunderbolts*",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-05-02T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+    "director": "Jake Schreier",
+    "cast": [
+      "Florence Pugh",
+      "Sebastian Stan",
+      "Julia Louis-Dreyfus"
+    ],
+    "runtime": 127,
+    "rating": 7.1,
+    "trailer": "7rs_HhSA7XY"
+  },
+  {
+    "id": "tt0104431",
+    "name": "Home Alone 2: Lost in New York",
+    "type": "movie",
+    "year": 1992,
+    "released": "1992-11-20T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "description": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve.",
+    "director": "Chris Columbus",
+    "cast": [
+      "Macaulay Culkin",
+      "Joe Pesci",
+      "Daniel Stern"
+    ],
+    "runtime": 120,
+    "rating": 6.9,
+    "trailer": "k0kJieJ1k6k"
+  },
+  {
+    "id": "tt21285562",
+    "name": "The Dog Stars",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-08-28T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "description": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife.",
+    "director": "Ridley Scott",
+    "cast": [
+      "Jacob Elordi",
+      "Margaret Qualley",
+      "Josh Brolin"
+    ],
+    "runtime": 119,
+    "rating": 6.2,
+    "trailer": "-xSxaE1ClEE"
+  },
+  {
+    "id": "tt0038650",
+    "name": "It's a Wonderful Life",
+    "type": "movie",
+    "year": 1947,
+    "released": "1947-01-07T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "description": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
+    "director": "Frank Capra",
+    "cast": [
+      "James Stewart",
+      "Donna Reed",
+      "Lionel Barrymore"
+    ],
+    "runtime": 131,
+    "rating": 8.6,
+    "trailer": "iLR3gZrU2Xo"
+  },
+  {
+    "id": "tt14173636",
+    "name": "The Invite",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-07-10T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+    "director": "Olivia Wilde",
+    "cast": [
+      "Seth Rogen",
+      "Olivia Wilde",
+      "Penélope Cruz"
+    ],
+    "runtime": 107,
+    "rating": 7.5,
+    "trailer": "nelkiuezJxg"
+  },
+  {
+    "id": "tt2709692",
+    "name": "The Grinch",
+    "type": "movie",
+    "year": 2018,
+    "released": "2018-11-09T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "description": "A grumpy Grinch plots to ruin Christmas for the village of Whoville.",
+    "director": "Yarrow Cheney, Scott Mosier",
+    "cast": [
+      "Benedict Cumberbatch",
+      "Cameron Seely",
+      "Rashida Jones"
+    ],
+    "runtime": 85,
+    "rating": 6.4,
+    "trailer": "_UOh0UX3alI"
+  },
+  {
+    "id": "tt0848228",
+    "name": "The Avengers",
+    "type": "movie",
+    "year": 2012,
+    "released": "2012-05-04T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "description": "Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
+    "director": "Joss Whedon",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Scarlett Johansson"
+    ],
+    "runtime": 143,
+    "rating": 8,
+    "trailer": "hIR8Ar-Z4hw"
+  },
+  {
+    "id": "tt0338348",
+    "name": "The Polar Express",
+    "type": "movie",
+    "year": 2004,
+    "released": "2004-11-10T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "description": "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.",
+    "director": "Robert Zemeckis",
+    "cast": [
+      "Tom Hanks",
+      "Chris Coppola",
+      "Michael Jeter"
+    ],
+    "runtime": 100,
+    "rating": 6.6,
+    "trailer": "f0oyHtZiJJs"
+  },
+  {
+    "id": "tt7526136",
+    "name": "Heart of the Beast",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-09-25T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "After a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+    "director": "David Ayer",
+    "cast": [
+      "Brad Pitt",
+      "J.K. Simmons",
+      "Anna Lambe"
+    ],
+    "runtime": 102,
+    "rating": 7.1,
+    "trailer": "UkMuGKqAux4"
+  },
+  {
+    "id": "tt0096061",
+    "name": "Scrooged",
+    "type": "movie",
+    "year": 1988,
+    "released": "1988-11-23T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "description": "A selfish, cynical television executive is haunted by three spirits bearing lessons on Christmas Eve.",
+    "director": "Richard Donner",
+    "cast": [
+      "Bill Murray",
+      "Karen Allen",
+      "John Forsythe"
+    ],
+    "runtime": 101,
+    "rating": 6.9,
+    "trailer": "3YjrsSEEreY"
+  },
+  {
+    "id": "tt4729430",
+    "name": "Klaus",
+    "type": "movie",
+    "year": 2019,
+    "released": "2019-11-15T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "A simple act of kindness always sparks another, even in a frozen, faraway place. When Smeerensburg's new postman, Jesper, befriends toymaker Klaus, their gifts melt an age-old feud and deliver a sleigh full of holiday traditions.",
+    "director": "Carlos Martínez López, Sergio Pablos",
+    "cast": [
+      "Jason Schwartzman",
+      "J.K. Simmons",
+      "Rashida Jones"
+    ],
+    "runtime": 97,
+    "rating": 8.2,
+    "trailer": "taE3PwurhYM"
+  },
+  {
+    "id": "tt0111070",
+    "name": "The Santa Clause",
+    "type": "movie",
+    "year": 1994,
+    "released": "1994-11-11T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "description": "When a man inadvertently makes Santa fall off his roof on Christmas Eve, he finds himself magically recruited to take his place.",
+    "director": "John Pasquin",
+    "cast": [
+      "Tim Allen",
+      "Judge Reinhold",
+      "Wendy Crewson"
+    ],
+    "runtime": 97,
+    "rating": 6.6,
+    "trailer": "aCc7bTJ8FCM"
+  },
+  {
+    "id": "tt30144839",
+    "name": "One Battle After Another",
+    "type": "movie",
+    "year": 2025,
+    "released": "2025-09-26T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "description": "When their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own.",
+    "director": "Paul Thomas Anderson",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Sean Penn",
+      "Benicio Del Toro"
+    ],
+    "runtime": 162,
+    "rating": 7.6,
+    "trailer": "u6GVb4p7oD4"
+  },
+  {
+    "id": "tt35511966",
+    "name": "La bola negra",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-12-02T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "History",
+      "Musical"
+    ],
+    "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+    "director": "Javier Ambrossi, Javier Calvo",
+    "cast": [
+      "Penélope Cruz",
+      "Glenn Close",
+      "Miguel Bernardeau"
+    ],
+    "runtime": 159,
+    "rating": 7,
+    "trailer": "lBVxKt0gKDY"
+  },
+  {
+    "id": "tt12003946",
+    "name": "Violent Night",
+    "type": "movie",
+    "year": 2022,
+    "released": "2022-12-02T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "description": "When an elite team of mercenaries breaks into a family compound on Christmas Eve, a disgruntled Santa Claus must take them out to save both the hostages and his Holiday.",
+    "director": "Tommy Wirkola",
+    "cast": [
+      "David Harbour",
+      "John Leguizamo",
+      "Beverly D&apos;Angelo"
+    ],
+    "runtime": 112,
+    "rating": 6.7,
+    "trailer": "a53e4HHnx_s"
+  },
+  {
+    "id": "tt14948432",
+    "name": "Red One",
+    "type": "movie",
+    "year": 2024,
+    "released": "2024-11-15T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in a globe-trotting, action-packed mission to save Christmas.",
+    "director": "Jake Kasdan",
+    "cast": [
+      "Dwayne Johnson",
+      "Chris Evans",
+      "Lucy Liu"
+    ],
+    "runtime": 124,
+    "rating": 6.2,
+    "trailer": "7l3hfD74X-4"
+  },
+  {
+    "id": "tt0087182",
+    "name": "Dune",
+    "type": "movie",
+    "year": 1984,
+    "released": "1984-12-14T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "A Duke's son leads desert warriors against the galactic emperor and his father's evil nemesis to free their desert world from the emperor's rule.",
+    "director": "David Lynch",
+    "cast": [
+      "Kyle MacLachlan",
+      "Virginia Madsen",
+      "Francesca Annis"
+    ],
+    "runtime": 136,
+    "rating": 6.2,
+    "trailer": "hjRG8kvMFw0"
+  },
+  {
+    "id": "tt34374553",
+    "name": "Victorian Psycho",
+    "type": "movie",
+    "year": 2026,
+    "released": "2026-11-13T00:00:00.000Z",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
+    "director": "Zachary Wigon",
+    "cast": [
+      "Maika Monroe",
+      "Jason Isaacs",
+      "Thomasin McKenzie"
+    ],
+    "runtime": 102,
+    "rating": 6.1,
+    "trailer": "sDiFol_2j2I"
+  },
+  {
+    "id": "tt33043892",
+    "name": "Dexter: Resurrection",
+    "type": "series",
+    "year": 2025,
+    "released": "2025-07-11T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
+    "director": "",
+    "cast": [
+      "Michael C. Hall",
+      "Uma Thurman",
+      "Jack Alcott"
+    ],
+    "runtime": 54,
+    "rating": 9,
+    "trailer": "84o1Q6fB20k"
+  },
+  {
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
+    "type": "series",
+    "year": 2025,
+    "released": "2025-07-21T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "description": "Sophie O'Neil moves to deep East Texas and succumbs to socialite Margo's charms. Her life is soon consumed by obsession, seduction, and murder.",
+    "director": "",
+    "cast": [
+      "Alexandria DeBerry",
+      "Malin Akerman",
+      "George Ferrier"
+    ],
+    "runtime": 53,
+    "rating": 6.8,
+    "trailer": "uZvZfqiAhdQ"
+  },
+  {
+    "id": "tt9813792",
+    "name": "From",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-02-20T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "description": "A town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings.",
+    "director": "",
+    "cast": [
+      "Harold Perrineau",
+      "Catalina Sandino Moreno",
+      "David Alpay"
+    ],
+    "runtime": 51,
+    "rating": 7.7,
+    "trailer": "pDHqAj4eJcM"
+  },
+  {
+    "id": "tt11691774",
+    "name": "Only Murders in the Building",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-08-31T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
+    "director": "",
+    "cast": [
+      "Steve Martin",
+      "Martin Short",
+      "Selena Gomez"
+    ],
+    "runtime": 35,
+    "rating": 8,
+    "trailer": "dKyX8rocAB8"
+  },
+  {
+    "id": "tt12324366",
+    "name": "Percy Jackson and the Olympians",
+    "type": "series",
+    "year": 2023,
+    "released": "2023-12-19T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Family"
+    ],
+    "description": "Demigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods.",
+    "director": "",
+    "cast": [
+      "Walker Scobell",
+      "Leah Sava&apos; Jeffries",
+      "Aryan Simhadri"
+    ],
+    "runtime": 41,
+    "rating": 7,
+    "trailer": "yT1ng2tiwLA"
+  },
+  {
+    "id": "tt31510819",
+    "name": "MobLand",
+    "type": "series",
+    "year": 2025,
+    "released": "2025-03-30T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "Power is up for grabs as two warring crime families clash in a battle that threatens to topple empires. In the crossfire stands Harry Da Souza, a street-smart 'fixer' who knows too well where loyalties lie when opposing forces col...",
+    "director": "",
+    "cast": [
+      "Tom Hardy",
+      "Pierce Brosnan",
+      "Paddy Considine"
+    ],
+    "runtime": 47,
+    "rating": 8.3,
+    "trailer": "qKGgw7Ob5f4"
+  },
+  {
+    "id": "tt7441658",
+    "name": "Black Clover",
+    "type": "series",
+    "year": 2017,
+    "released": "2017-10-03T00:00:00.000Z",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+    "director": "",
+    "cast": [
+      "Gakuto Kajiwara",
+      "Dallas Reid",
+      "Jill Harris"
+    ],
+    "runtime": 25,
+    "rating": 8.2,
+    "trailer": "QwNWY6z93O4"
+  },
+  {
+    "id": "tt15203646",
+    "name": "Bad Monkey",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-08-14T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+    "director": "",
+    "cast": [
+      "Vince Vaughn",
+      "Natalie Martinez",
+      "L. Scott Caldwell"
+    ],
+    "runtime": 47,
+    "rating": 7.4,
+    "trailer": "RokJ4M2UjNc"
+  },
+  {
+    "id": "tt16358384",
+    "name": "Tulsa King",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-11-13T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
+    "director": "",
+    "cast": [
+      "Sylvester Stallone",
+      "Andrea Savage",
+      "Martin Starr"
+    ],
+    "runtime": 40,
+    "rating": 7.9,
+    "trailer": "aaQSScwZPbA"
+  },
+  {
+    "id": "tt4406178",
+    "name": "The Gilded Age",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-01-24T00:00:00.000Z",
+    "genres": [
+      "Drama"
+    ],
+    "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+    "director": "",
+    "cast": [
+      "Carrie Coon",
+      "Morgan Spector",
+      "Louisa Jacobson"
+    ],
+    "runtime": 55,
+    "rating": 8.1,
+    "trailer": "wKj1cMz3yfI"
+  },
+  {
+    "id": "tt11041332",
+    "name": "Yellowjackets",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-11-14T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+    "director": "",
+    "cast": [
+      "Melanie Lynskey",
+      "Sophie Nélisse",
+      "Jasmin Savoy Brown"
+    ],
+    "runtime": 58,
+    "rating": 7.7,
+    "trailer": "Axx9Qhct49w"
+  },
+  {
+    "id": "tt4276618",
+    "name": "C.B. Strike",
+    "type": "series",
+    "year": 2017,
+    "released": "2018-06-01T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique skills to investigate complex cases that the London police are unable to solve.",
+    "director": "",
+    "cast": [
+      "Tom Burke",
+      "Holliday Grainger",
+      "Kerr Logan"
+    ],
+    "runtime": 58,
+    "rating": 7.9,
+    "trailer": "tM8TECB9GAk"
+  },
+  {
+    "id": "tt5875444",
+    "name": "Slow Horses",
+    "type": "series",
+    "year": 2022,
+    "released": "2022-04-01T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
+    "director": "",
+    "cast": [
+      "Gary Oldman",
+      "Jack Lowden",
+      "Kristin Scott Thomas"
+    ],
+    "runtime": 46,
+    "rating": 8.4,
+    "trailer": "O9ZJChzPn0U"
+  },
+  {
+    "id": "tt27497448",
+    "name": "A Knight of the Seven Kingdoms",
+    "type": "series",
+    "year": 2026,
+    "released": "2026-01-18T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "description": "A century before the events of \"Game of Thrones,\" Ser Duncan the Tall, and his squire, Egg, wander through Westeros while the Targaryen dynasty rule the Iron Throne. Great destinies and enemies await the incomparable friends.",
+    "director": "",
+    "cast": [
+      "Peter Claffey",
+      "Dexter Sol Ansell",
+      "Daniel Ings"
+    ],
+    "runtime": 33,
+    "rating": 8.6,
+    "trailer": "sItUCKJQLTU"
+  },
+  {
+    "id": "tt1196946",
+    "name": "The Mentalist",
+    "type": "series",
+    "year": 2008,
+    "released": "2008-09-23T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
+    "director": "",
+    "cast": [
+      "Simon Baker",
+      "Robin Tunney",
+      "Tim Kang"
+    ],
+    "runtime": 43,
+    "rating": 8.2,
+    "trailer": "nn2Q69pSC_M"
+  },
+  {
+    "id": "tt21097264",
+    "name": "East of Eden",
+    "type": "series",
+    "year": 2026,
+    "released": "2026-10-01T00:00:00.000Z",
+    "genres": [
+      "Drama"
+    ],
+    "description": "In the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel.",
+    "director": "",
+    "cast": [
+      "Florence Pugh",
+      "Christopher Abbott",
+      "Mike Faist"
+    ],
+    "runtime": 59,
+    "rating": 8.1,
+    "trailer": "M9NWvGZViCg"
+  },
+  {
+    "id": "tt27995113",
+    "name": "Black Doves",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-12-05T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "After her lover is murdered by members of London's underworld, a spy - who is publicly the wife of the British Defence Secretary - is protected by an old friend from their agency.",
+    "director": "",
+    "cast": [
+      "Keira Knightley",
+      "Ben Whishaw",
+      "Charlotte Rice-Foley"
+    ],
+    "runtime": 53,
+    "rating": 7.2,
+    "trailer": "shzJzjVscno"
+  },
+  {
+    "id": "tt23112594",
+    "name": "VisionQuest",
+    "type": "series",
+    "year": 2026,
+    "released": "2026-10-13T00:00:00.000Z",
+    "genres": [
+      "Action"
+    ],
+    "description": "Vision is faced with many challenges while trying to regain his memory and humanity.",
+    "director": "",
+    "cast": [
+      "Paul Bettany",
+      "James Spader",
+      "Ruaridh Mollica"
+    ],
+    "runtime": 54,
+    "rating": 7.8,
+    "trailer": "sXKnmgmbkoE"
+  },
+  {
+    "id": "tt13111078",
+    "name": "Lioness",
+    "type": "series",
+    "year": 2023,
+    "released": "2023-07-23T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "description": "CIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror.",
+    "director": "",
+    "cast": [
+      "Zoe Saldaña",
+      "Laysla De Oliveira",
+      "Dave Annable"
+    ],
+    "runtime": 49,
+    "rating": 7.9,
+    "trailer": "uEjcXhW7CXo"
+  },
+  {
+    "id": "tt7587890",
+    "name": "The Rookie",
+    "type": "series",
+    "year": 2018,
+    "released": "2018-10-16T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
+    "director": "",
+    "cast": [
+      "Nathan Fillion",
+      "Alyssa Diaz",
+      "Richard T. Jones"
+    ],
+    "runtime": 44,
+    "rating": 8,
+    "trailer": "8BPlx6eK1vc"
+  },
+  {
+    "id": "tt21906238",
+    "name": "Rivals",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-10-18T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "description": "Follows Rupert Campbell-Black and Tony Baddingham as they have a longstanding rivalry that comes to a head.",
+    "director": "",
+    "cast": [
+      "Oliver Chris",
+      "Danny Dyer",
+      "Bryony Hannah"
+    ],
+    "runtime": 55,
+    "rating": 7.9,
+    "trailer": "vnoFk7f-Oeo"
+  },
+  {
+    "id": "tt0773262",
+    "name": "Dexter",
+    "type": "series",
+    "year": 2006,
+    "released": "2006-10-01T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "He's smart. He's lovable. He's Dexter Morgan, America's favorite serial killer, who spends his days solving crimes and his nights committing them.",
+    "director": "",
+    "cast": [
+      "Michael C. Hall",
+      "Jennifer Carpenter",
+      "David Zayas"
+    ],
+    "runtime": 53,
+    "rating": 8.6,
+    "trailer": "YQeUmSD1c3g"
+  },
+  {
+    "id": "tt5622316",
+    "name": "The Chosen",
+    "type": "series",
+    "year": 2017,
+    "released": "2019-04-21T00:00:00.000Z",
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "description": "The Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings.",
+    "director": "",
+    "cast": [
+      "Shahar Isaac",
+      "Jonathan Roumie",
+      "Elizabeth Tabish"
+    ],
+    "runtime": 58,
+    "rating": 9.1,
+    "trailer": "5CVj41dtkIA"
+  },
+  {
+    "id": "tt13210838",
+    "name": "The Gentlemen",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-03-07T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere.",
+    "director": "",
+    "cast": [
+      "Theo James",
+      "Kaya Scodelario",
+      "Joely Richardson"
+    ],
+    "runtime": 53,
+    "rating": 8.1,
+    "trailer": "wyEOwHrpZH4"
+  },
+  {
+    "id": "tt31710249",
+    "name": "Stick",
+    "type": "series",
+    "year": 2025,
+    "released": "2025-06-04T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Sport"
+    ],
+    "description": "An over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success.",
+    "director": "",
+    "cast": [
+      "Owen Wilson",
+      "Lilli Kay",
+      "Mariana Treviño"
+    ],
+    "runtime": 33,
+    "rating": 7.2,
+    "trailer": "72oB_zVF_6o"
+  },
+  {
+    "id": "tt14688458",
+    "name": "Silo",
+    "type": "series",
+    "year": 2023,
+    "released": "2023-05-05T00:00:00.000Z",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+    "director": "",
+    "cast": [
+      "Rebecca Ferguson",
+      "Shane McRae",
+      "Common"
+    ],
+    "runtime": 51,
+    "rating": 8.1,
+    "trailer": "8ZYhuvIv1pA"
+  },
+  {
+    "id": "tt10986410",
+    "name": "Ted Lasso",
+    "type": "series",
+    "year": 2020,
+    "released": "2020-08-14T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Sport"
+    ],
+    "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
+    "director": "",
+    "cast": [
+      "Jason Sudeikis",
+      "Hannah Waddingham",
+      "Jeremy Swift"
+    ],
+    "runtime": 43,
+    "rating": 8.7,
+    "trailer": "BwPcMIDFVKw"
+  },
+  {
+    "id": "tt11379026",
+    "name": "Ghosts",
+    "type": "series",
+    "year": 2021,
+    "released": "2021-10-07T00:00:00.000Z",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "description": "A young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts. Based on the UK ser...",
+    "director": "",
+    "cast": [
+      "Rose McIver",
+      "Utkarsh Ambudkar",
+      "Brandon Scott Jones"
+    ],
+    "runtime": 21,
+    "rating": 7.9,
+    "trailer": "kaOCCmwAhGc"
+  },
+  {
+    "id": "tt32378211",
+    "name": "Mistletoe Murders",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-10-31T00:00:00.000Z",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Christmas store owner Emily Lane's sleuthing skills are put to the test as she investigates local murders. Despite Detective Sam Wilner's growing affection for her, Emily's enigmatic past raises suspicions about her true motives.",
+    "director": "",
+    "cast": [
+      "Sarah Drew",
+      "Peter Mooney",
+      "Sierra Marilyn Riley"
+    ],
+    "runtime": 42,
+    "rating": 7.6,
+    "trailer": "-ELUrS99atc"
+  },
+  {
+    "id": "tt6151526",
+    "name": "The Rainmaker",
+    "type": "series",
+    "year": 2025,
+    "released": "2025-08-15T00:00:00.000Z",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "Based on the 1995 novel by John Grisham, the series follows a young lawyer who finds himself trapped by the dangerous firm that has hired him.",
+    "director": "",
+    "cast": [
+      "Milo Callaghan",
+      "Lana Parrilla",
+      "Madison Iseman"
+    ],
+    "runtime": 43,
+    "rating": 7.1,
+    "trailer": "Lw0LV7iVX70"
+  },
+  {
+    "id": "tt33332385",
+    "name": "Widow's Bay",
+    "type": "series",
+    "year": 2026,
+    "released": "2026-04-29T00:00:00.000Z",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "description": "A skeptical mayor leads the superstitious residents of a cursed New England island.",
+    "director": "",
+    "cast": [
+      "Matthew Rhys",
+      "Kate O&apos;Flynn",
+      "Kevin Carroll"
+    ],
+    "runtime": 38,
+    "rating": 8.1,
+    "trailer": "VcpYPxKeGAc"
+  },
+  {
+    "id": "tt0364845",
+    "name": "NCIS",
+    "type": "series",
+    "year": 2003,
+    "released": "2003-09-23T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Follows the Major Case Response Team (MCRT for short) of the Naval Criminal Investigative Servic (also known as NCIS) as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families.",
+    "director": "",
+    "cast": [
+      "Sean Murray",
+      "David McCallum",
+      "Mark Harmon"
+    ],
+    "runtime": 45,
+    "rating": 7.8,
+    "trailer": "BhtDgn31XZo"
+  },
+  {
+    "id": "tt13875494",
+    "name": "Tracker",
+    "type": "series",
+    "year": 2024,
+    "released": "2024-02-11T00:00:00.000Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Colter Shaw travels the country in his old-school RV, helping police and private citizens solve crimes and locate missing persons--until his latest case changes everything.",
+    "director": "",
+    "cast": [
+      "Justin Hartley",
+      "Fiona Rene",
+      "Chris Lee"
+    ],
+    "runtime": 42,
+    "rating": 7.2,
+    "trailer": "Hw6RlFyPbNM"
+  },
+  {
+    "id": "tt31938062",
+    "name": "The Pitt",
+    "type": "series",
+    "year": 2025,
+    "released": "2025-01-09T00:00:00.000Z",
+    "genres": [
+      "Drama"
+    ],
+    "description": "The daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ...",
+    "director": "",
+    "cast": [
+      "Noah Wyle",
+      "Patrick Ball",
+      "Katherine LaNasa"
+    ],
+    "runtime": 48,
+    "rating": 8.9,
+    "trailer": "ufR_08V38sQ"
+  }
+]
